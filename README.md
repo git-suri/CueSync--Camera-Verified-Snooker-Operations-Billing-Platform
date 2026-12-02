@@ -14,7 +14,7 @@
 
 <p align="center">
   <a href="./Snooker_Parlour_Operations_Case_Study.pdf">
-    <img src="https://img.shields.io/badge/📄_Read_the_Full_Case_Study-PDF,_4_pages-C2474B?style=for-the-badge" alt="Read the full case study (PDF)">
+    <img src="https://img.shields.io/badge/📄_Read_the_Full_Case_Study-PDF,_5_pages-C2474B?style=for-the-badge" alt="Read the full case study (PDF)">
   </a>
 </p>
 
