@@ -120,7 +120,7 @@ The complete 4-page write-up covers the product thinking, architecture, computer
   </a>
 </p>
 
-> 📎 **Place your PDF here:** save it in the repository root as `Snooker_Parlour_Operations_Case_Study.pdf` so both buttons above work.
+
 
 **Inside the PDF**
 
